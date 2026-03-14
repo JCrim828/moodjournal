@@ -1,0 +1,4 @@
+
+#environment variables (Should already be ignored but just to be safe)
+.env
+.env.*
